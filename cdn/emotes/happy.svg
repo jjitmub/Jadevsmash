@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190">
+  <!-- Happy face -->
+  <circle cx="95" cy="95" r="75" fill="#FFD700"/>
+  <ellipse cx="70" cy="85" rx="15" ry="23" fill="black"/>
+  <ellipse cx="120" cy="85" rx="15" ry="23" fill="black"/>
+  <path d="M80 140 Q100 160 120 140"
+        fill="none" stroke="black"
+        stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Thumbs-up -->
+  <g transform="translate(166 59) scale(.65)">
+    <path d="M48 70 L48 132 L20 132 L20 70 Z"
+          fill="#FFD54F"
+          stroke="#9A6500"
+          stroke-width="2.5"/>
+
+    <path d="M48 72 L62 72
+      Q68 65 70 54 L76 30
+      Q79 18 89 20 Q100 22 99 34
+      L94 63 L122 63
+      Q136 63 136 77 L132 115
+      Q130 132 115 132 L48 132 Z"
+      fill="#FFCA28"
+      stroke="#9A6500"
+      stroke-width="3"
+      stroke-linejoin="round"/>
+
+    <path d="M94 63 Q104 69 103 78
+      M103 78 Q114 73 124 77
+      M101 94 Q113 90 131 95
+      M99 111 Q113 108 129 113"
+      fill="none"
+      stroke="#D99A16"
+      stroke-width="2.5"
+      stroke-linecap="round"/>
+  </g>
+</svg>
