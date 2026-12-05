@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="75" fill="#FFD700"/>
+
+  <!-- Laughing eyes >< -->
+  <path d="M55 75 L88 100 M88 75 L55 100"
+        stroke="black" stroke-width="7" stroke-linecap="round"/>
+  <path d="M112 75 L145 100 M145 75 L112 100"
+        stroke="black" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Laughing mouth -->
+  <path d="M75 125 Q100 175 125 125 Z" fill="black"/>
+</svg>
