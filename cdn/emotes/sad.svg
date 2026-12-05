@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Yellow face -->
+  <circle cx="100" cy="100" r="75" fill="#FFD700"/>
+
+  <!-- Eyes -->
+  <ellipse cx="75" cy="85" rx="15" ry="23" fill="black"/>
+  <ellipse cx="125" cy="85" rx="15" ry="23" fill="black"/>
+
+  <!-- Sad mouth -->
+  <path d="M85 150 Q105 125 125 150"
+        fill="none"
+        stroke="black"
+        stroke-width="3"
+        stroke-linecap="round"/>
+
+  <!-- Blue tear -->
+  <path d="M139 111 L127 135 Q139 144 151 135 Z"
+        fill="#168CFF"/>
+</svg>
